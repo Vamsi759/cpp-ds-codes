@@ -222,7 +222,7 @@ int main()
     g.insert(0,2,4);
     g.insert(0,3,7);
     g.insert(3,2,2);
-    g.insert(3,4,2);//g.print();*/
+    g.insert(3,4,2);//g.print();*//*
     vector<int>p={0,1,1,1,2,2,0,2,4,0,3,7,3,2,2,3,4,2};
     for(int i=0;i<p.size();i+=3){
         cout<<p[i]<<p[i+1]<<p[i+2]<<endl;
